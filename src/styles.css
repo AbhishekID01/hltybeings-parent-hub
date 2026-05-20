@@ -1,0 +1,301 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * HLTYBeings — Reimagined Premium Parent-Focused Palette.
+ * Deep Forest Greens + Calming Sage + Clean Linen Backgrounds.
+ * Built for an elegant, trustworthy, and emotionally grounding parent experience.
+ */
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --radius-4xl: calc(var(--radius) + 16px);
+
+  --font-sans: "Nunito", "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-display: "Fraunces", "Plus Jakarta Sans", ui-serif, Georgia, serif;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary-soft: var(--primary-soft);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-ring-offset-background: var(--background);
+
+  /* Refreshed Premium Botanical Design Tokens */
+  --color-sun: var(--sun);
+  --color-sun-foreground: var(--sun-foreground);
+  --color-mint: var(--mint);
+  --color-mint-foreground: var(--mint-foreground);
+  --color-sky: var(--sky);
+  --color-sky-foreground: var(--sky-foreground);
+  --color-berry: var(--berry);
+  --color-berry-foreground: var(--berry-foreground);
+
+  --color-risk-1: var(--risk-1);
+  --color-risk-2: var(--risk-2);
+  --color-risk-3: var(--risk-3);
+  --color-risk-4: var(--risk-4);
+  --color-risk-5: var(--risk-5);
+
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+:root {
+  --radius: 1.25rem;
+
+  /* Premium Warm Linen & Canvas bases */
+  --background: oklch(0.98 0.006 140);
+  --foreground: oklch(0.18 0.024 165);
+
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.18 0.024 165);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.18 0.024 165);
+
+  /* Primary #163832 - Trustworthy Deep Emerald Pine */
+  --primary: oklch(0.28 0.046 165);
+  --primary-foreground: oklch(0.98 0.015 155);
+  --primary-soft: oklch(0.93 0.02 160);
+
+  /* Secondary #8EB69B - Calming Leaf Sage */
+  --secondary: oklch(0.74 0.045 155);
+  --secondary-foreground: oklch(0.24 0.04 165);
+
+  --muted: oklch(0.94 0.01 160);
+  --muted-foreground: oklch(0.45 0.02 165);
+
+  --accent: oklch(0.88 0.025 160);
+  --accent-foreground: oklch(0.24 0.04 165);
+
+  --destructive: oklch(0.55 0.15 30);
+  --destructive-foreground: oklch(0.99 0.01 30);
+
+  --border: oklch(0.90 0.015 160);
+  --input: oklch(0.91 0.015 160);
+  --ring: oklch(0.28 0.046 165);
+
+  /* Mapped Brand Overlays from the image steps */
+  --sun: oklch(0.95 0.025 155);            /* Light Tint #DAF1DE */
+  --sun-foreground: oklch(0.24 0.04 165);   /* Dark Content contrast */
+  --mint: oklch(0.74 0.045 155);           /* Mid Sage #8EB69B */
+  --mint-foreground: oklch(0.14 0.02 170);  /* Deepest Forest #051F20 */
+  --sky: oklch(0.42 0.046 168);            /* Teal-Green Accent #235347 */
+  --sky-foreground: oklch(0.98 0.015 155);  
+  --berry: oklch(0.21 0.031 166);          /* Deep Olive Jade #0B2B26 */
+  --berry-foreground: oklch(0.95 0.025 155);
+
+  /* Risk Scale - Safest starts with image's natural #DAF1DE tint transitioning to alert tone */
+  --risk-1: oklch(0.92 0.035 155);
+  --risk-2: oklch(0.74 0.045 155);
+  --risk-3: oklch(0.78 0.11 85);
+  --risk-4: oklch(0.68 0.14 45);
+  --risk-5: oklch(0.55 0.16 28);
+
+  --chart-1: oklch(0.28 0.046 165);
+  --chart-2: oklch(0.42 0.046 168);
+  --chart-3: oklch(0.74 0.045 155);
+  --chart-4: oklch(0.21 0.031 166);
+  --chart-5: oklch(0.14 0.02 170);
+
+  --sidebar: oklch(0.97 0.008 160);
+  --sidebar-foreground: oklch(0.18 0.024 165);
+  --sidebar-primary: oklch(0.28 0.046 165);
+  --sidebar-primary-foreground: oklch(0.98 0.015 155);
+  --sidebar-accent: oklch(0.91 0.02 155);
+  --sidebar-accent-foreground: oklch(0.24 0.04 165);
+  --sidebar-border: oklch(0.89 0.01 160);
+  --sidebar-ring: oklch(0.28 0.046 165);
+}
+
+.dark {
+  --background: oklch(0.14 0.02 170); /* Derived from deep #051F20 */
+  --foreground: oklch(0.95 0.025 155);
+  --card: oklch(0.17 0.022 168);      /* Derived from #0B2B26 */
+  --card-foreground: oklch(0.95 0.025 155);
+  --popover: oklch(0.17 0.022 168);
+  --popover-foreground: oklch(0.95 0.025 155);
+  
+  --primary: oklch(0.74 0.045 155);   /* Sage surfaces take center in dark mode */
+  --primary-foreground: oklch(0.14 0.02 170);
+  --primary-soft: oklch(0.24 0.04 165);
+  
+  --secondary: oklch(0.28 0.046 165);
+  --secondary-foreground: oklch(0.95 0.025 155);
+  
+  --muted: oklch(0.21 0.02 165);
+  --muted-foreground: oklch(0.70 0.02 160);
+  --accent: oklch(0.25 0.04 165);
+  --accent-foreground: oklch(0.95 0.025 155);
+  
+  --destructive: oklch(0.60 0.16 28);
+  --destructive-foreground: oklch(0.99 0.01 28);
+  
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 12%);
+  --ring: oklch(0.74 0.045 155);
+
+  --sun: oklch(0.28 0.046 165);
+  --sun-foreground: oklch(0.95 0.025 155);
+  --mint: oklch(0.42 0.046 168);
+  --mint-foreground: oklch(0.98 0.015 155);
+  --sky: oklch(0.74 0.045 155);
+  --sky-foreground: oklch(0.14 0.02 170);
+  --berry: oklch(0.92 0.035 155);
+  --berry-foreground: oklch(0.14 0.02 170);
+
+  /* Risk Scale Custom offsets */
+  --risk-1: oklch(0.42 0.046 168);
+  --risk-2: oklch(0.55 0.045 160);
+  --risk-3: oklch(0.72 0.12 85);
+  --risk-4: oklch(0.65 0.14 45);
+  --risk-5: oklch(0.58 0.16 28);
+
+  --sidebar: oklch(0.17 0.022 168);
+  --sidebar-foreground: oklch(0.95 0.025 155);
+  --sidebar-primary: oklch(0.74 0.045 155);
+  --sidebar-primary-foreground: oklch(0.14 0.02 170);
+  --sidebar-accent: oklch(0.24 0.04 165);
+  --sidebar-accent-foreground: oklch(0.95 0.025 155);
+  --sidebar-border: oklch(1 0 0 / 10%);
+  --sidebar-ring: oklch(0.74 0.045 155);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.015em;
+    font-weight: 600;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  /* Sophisticated Soft Forest Grid Structure */
+  .bg-grid-soft {
+    background-image:
+      radial-gradient(circle at 1px 1px, color-mix(in oklab, var(--primary) 10%, transparent) 1.2px, transparent 0);
+    background-size: 24px 24px;
+  }
+
+  /* Muted organic confetti array */
+  /* .bg-confetti {
+    background-image:
+      radial-gradient(circle at 20% 30%, color-mix(in oklab, var(--primary) 25%, transparent) 6px, transparent 7px),
+      radial-gradient(circle at 75% 20%, color-mix(in oklab, var(--sun) 40%, transparent) 8px, transparent 9px),
+      radial-gradient(circle at 60% 75%, color-mix(in oklab, var(--mint) 35%, transparent) 7px, transparent 8px),
+      radial-gradient(circle at 15% 80%, color-mix(in oklab, var(--sky) 35%, transparent) 9px, transparent 10px);
+    background-size: 280px 280px;
+    background-repeat: repeat;
+  } */
+
+  /* Upgraded Premium Soft Botanical Gradient Mesh */
+  /* .bg-mesh-soft {
+    background:
+      radial-gradient(45% 60% at 10% 20%, color-mix(in oklab, var(--secondary) 35%, transparent) 0%, transparent 60%),
+      radial-gradient(45% 60% at 90% 80%, color-mix(in oklab, var(--primary) 18%, transparent) 0%, transparent 60%),
+      var(--background);
+  } */
+
+  /* Gradient brand text - transitioning through the new deep organic steps */
+  .text-brand-gradient {
+    background-image: linear-gradient(120deg, var(--primary) 0%, var(--sky) 50%, var(--berry) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  /* Softened Depth shadows with dark-green tinted ambient occlusions */
+  .shadow-pop {
+    box-shadow:
+      0 1px 0 0 color-mix(in oklab, var(--foreground) 5%, transparent),
+      0 12px 35px -12px color-mix(in oklab, var(--primary) 20%, transparent);
+  }
+
+  .shadow-pop-sun {
+    box-shadow:
+      0 1px 0 0 color-mix(in oklab, var(--foreground) 4%, transparent),
+      0 14px 40px -14px color-mix(in oklab, var(--sky) 25%, transparent);
+  }
+
+  /* Styled hand-drawn stroke utilizing the new secondary color token */
+  .squiggle {
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 8' preserveAspectRatio='none'><path d='M0 4 Q 15 0 30 4 T 60 4 T 90 4 T 120 4' fill='none' stroke='%23163832' stroke-width='2.5' stroke-linecap='round'/></svg>");
+    background-repeat: no-repeat;
+    background-position: 0 100%;
+    background-size: 100% 0.5em;
+    padding-bottom: 0.15em;
+  }
+
+  /* Micro-animations */
+  @keyframes float-bob {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-6px); }
+  }
+  .animate-float { animation: float-bob 6s ease-in-out infinite; }
+  .animate-float-slow { animation: float-bob 9s ease-in-out infinite; }
+
+  @keyframes wiggle {
+    0%, 100% { transform: rotate(-2deg); }
+    50% { transform: rotate(2deg); }
+  }
+  .animate-wiggle { animation: wiggle 4s ease-in-out infinite; }
+
+  /* Smooth organic container variations */
+  .blob-1 { border-radius: 60% 40% 55% 45% / 50% 55% 45% 50%; }
+  .blob-2 { border-radius: 45% 55% 60% 40% / 50% 45% 55% 45%; }
+  .blob-3 { border-radius: 50% 50% 40% 60% / 55% 45% 55% 45%; }
+}

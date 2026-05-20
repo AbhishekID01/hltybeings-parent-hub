@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Rooted mark">
+  <title>Rooted</title>
+  <!-- Soft circular badge -->
+  <circle cx="32" cy="32" r="30" fill="hsl(var(--primary-soft, 28 60% 94%))" />
+  <circle cx="32" cy="32" r="30" fill="none" stroke="hsl(var(--primary, 18 75% 55%))" stroke-opacity="0.18" stroke-width="1.5" />
+
+  <!-- Sprout: stem -->
+  <path d="M32 44 V22"
+        stroke="hsl(var(--primary, 18 75% 55%))"
+        stroke-width="3"
+        stroke-linecap="round" />
+
+  <!-- Sprout: left leaf -->
+  <path d="M32 28 C24 26 20 20 20 14 C26 14 31 18 32 24 Z"
+        fill="hsl(var(--primary, 18 75% 55%))" />
+
+  <!-- Sprout: right leaf -->
+  <path d="M32 24 C33 18 38 14 44 14 C44 20 40 26 32 28 Z"
+        fill="hsl(var(--primary, 18 75% 55%))"
+        fill-opacity="0.85" />
+
+  <!-- Roots -->
+  <path d="M32 44 C28 47 24 49 20 50"
+        stroke="hsl(var(--primary, 18 75% 55%))"
+        stroke-width="2.2"
+        stroke-linecap="round" fill="none" />
+  <path d="M32 44 C36 47 40 49 44 50"
+        stroke="hsl(var(--primary, 18 75% 55%))"
+        stroke-width="2.2"
+        stroke-linecap="round" fill="none" />
+  <path d="M32 46 C32 50 32 53 32 56"
+        stroke="hsl(var(--primary, 18 75% 55%))"
+        stroke-width="2.2"
+        stroke-linecap="round" fill="none" />
+  <path d="M26 48 C24 50 23 52 22 54"
+        stroke="hsl(var(--primary, 18 75% 55%))"
+        stroke-width="1.6"
+        stroke-linecap="round" fill="none"
+        opacity="0.7" />
+  <path d="M38 48 C40 50 41 52 42 54"
+        stroke="hsl(var(--primary, 18 75% 55%))"
+        stroke-width="1.6"
+        stroke-linecap="round" fill="none"
+        opacity="0.7" />
+</svg>

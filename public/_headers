@@ -1,0 +1,30 @@
+# Cloudflare-style headers map. Picked up automatically when assets are
+# served via Cloudflare Pages-compatible asset handlers, and documents the
+# caching policy we rely on in production.
+#
+# Hashed Vite build assets — safe to cache forever.
+/_build/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Common static formats (fonts, images, audio) — long-lived, content rarely changes.
+/*.webp
+  Cache-Control: public, max-age=31536000, immutable
+/*.avif
+  Cache-Control: public, max-age=31536000, immutable
+/*.png
+  Cache-Control: public, max-age=31536000, immutable
+/*.jpg
+  Cache-Control: public, max-age=31536000, immutable
+/*.svg
+  Cache-Control: public, max-age=31536000, immutable
+/*.woff2
+  Cache-Control: public, max-age=31536000, immutable
+
+# HTML — short cache, must revalidate so deployments propagate.
+/*.html
+  Cache-Control: public, max-age=0, must-revalidate
+/
+  Cache-Control: public, max-age=0, must-revalidate
